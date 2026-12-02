@@ -88,3 +88,4 @@ modele50 = LinearRegression()
 modele50.fit(X50, y50)
 print(modele50.coef_[0], modele50.intercept_)
 
+#brouillon iawow    
