@@ -54,5 +54,5 @@ predictions = modele3.predict(X_test)
 print(mean_absolute_error(y_test, predictions))
 
 print(dict(zip(VARIABLES, modele3.coef_))),
-cars = pd.DataFrame([[1356, 86, 3277]], columns=VARIABLES)
+cars = pd.DataFrame([[1356, 86, 5]], columns=VARIABLES)
 modele3.predict(cars)
